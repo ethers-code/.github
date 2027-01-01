@@ -1,3 +1,5 @@
+![Ethers Code Banner](https://raw.githubusercontent.com/ethers-code/ethers-brand-assets/main/Ethers_Code_Banner_Corporativo_Oscuro_OG_16x9.jpg)
+
 # ETHERS | CODE
 
 > **Ingeniería de software para sistemas que perduran.**
